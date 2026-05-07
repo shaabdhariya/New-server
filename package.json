@@ -1,0 +1,30 @@
+{
+  "name": "persistent-message-sender-bot",
+  "version": "1.0.0",
+  "description": "Persistent Message Sender Bot using Express and WebSocket",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "express",
+    "websocket",
+    "facebook-bot",
+    "nodejs"
+  ],
+  "author": "Amit",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "fca-mafiya": "^1.6.2",
+    "uuid": "^9.0.1",
+    "ws": "^8.17.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
